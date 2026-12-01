@@ -31,9 +31,9 @@ dependencies = [
 
 [[package]]
 name = "anyhow"
-version = "1.0.104"
+version = "1.0.105"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
+checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "as-slice"
@@ -580,9 +580,9 @@ dependencies = [
 
 [[package]]
 name = "esp-idf-hal"
-version = "0.47.0"
+version = "0.48.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "52353908ed84c0290500557d7097ebf95985a6a9c98ea89cfb1ff9606ff7608f"
+checksum = "d5995e088a0fa48da266680c05cfdb2ce4893816a0cb9c8b5823fbef77f23407"
 dependencies = [
  "atomic-waker",
  "critical-section",
@@ -604,14 +604,16 @@ dependencies = [
 
 [[package]]
 name = "esp-idf-svc"
-version = "0.53.0"
+version = "0.54.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "80528df10e8ee316043f0a53bcbec3126a217168813afdcae11078a5f34e60c9"
+checksum = "f65a5464cf919ed71d9d399a633c7b61567621fa7cdd27dfa896f4e4cfaab5a8"
 dependencies = [
  "embassy-futures",
+ "embassy-sync",
  "embassy-time-driver",
  "embassy-time-queue-utils",
  "embedded-hal-async",
+ "embedded-io-async",
  "embedded-svc",
  "embuild",
  "enumset",
@@ -625,9 +627,9 @@ dependencies = [
 
 [[package]]
 name = "esp-idf-sys"
-version = "0.38.1"
+version = "0.39.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "77deab475cab0b375e20c7450b0d265f928480af712214c84e848df0f57c29f4"
+checksum = "dc72d57cd60c8734ecd3096fde21c27bd18387db7918763fc8c7ef68667ecf03"
 dependencies = [
  "anyhow",
  "build-time",
@@ -958,9 +960,9 @@ checksum = "4744e383959f0db86ede514b809b1c53251889093803c05267acc7d4e7030d70"
 
 [[package]]
 name = "log"
-version = "0.4.34"
+version = "0.4.35"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
+checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "memchr"
